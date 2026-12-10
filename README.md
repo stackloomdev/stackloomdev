@@ -78,6 +78,16 @@ The browser is also a place to play. I explore atmosphere, interaction, and game
 | **[Last Beacon · 最后的灯塔](https://github.com/stackloomdev/last-beacon)** | An isometric island defense game. Connect the power grid, build defenses, and keep the lighthouse alive. | [Play ↗](https://last-beacon.loupengju.cc/) |
 | **[Ink Blade · 墨刃](https://github.com/stackloomdev/ink-blade)** | An ink-inspired action prototype built with Three.js and WebGL 2. Combos, parries, and a rain-soaked bamboo forest. | [Play ↗](https://ink-blade.pjstack.dev/) |
 
+## Research spotlight · 研究收录
+
+Two of my games, **[Last Beacon](https://github.com/stackloomdev/last-beacon)** and **[Silent Meridian](https://github.com/stackloomdev/silent-meridian)**, were selected as reference games in [GameRecreationBench](https://arxiv.org/abs/2611.41733), a research preprint by authors affiliated with Nanjing University and NVIDIA (November 2026). The benchmark evaluates how coding agents recreate games through play.
+
+Silent Meridian is featured in Appendix C.1 and Figure S8: Claude Opus 5.5's recreation scored **98.65/100** for fidelity to the original, the highest in the reported experiments.
+
+我的两款开源游戏入选了 GameRecreationBench 的 100 款参考游戏。其中《静默子午线》还被论文选为完整复刻过程的案例，AI 复刻版本的还原度为整个实验最高。
+
+[Read the paper ↗](https://arxiv.org/html/2611.41733v1) · [Explore the dataset ↗](https://huggingface.co/datasets/lulidong/GameRecreationBench)
+
 ## Tools & approach
 
 **Interfaces** &nbsp; `TypeScript` `JavaScript` `React` `Next.js` `Vite`<br />
