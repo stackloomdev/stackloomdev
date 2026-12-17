@@ -82,9 +82,9 @@ The browser is also a place to play. I explore atmosphere, interaction, and game
 
 Two of my games, **[Last Beacon](https://github.com/stackloomdev/last-beacon)** and **[Silent Meridian](https://github.com/stackloomdev/silent-meridian)**, were selected as reference games in [GameRecreationBench](https://arxiv.org/abs/2611.41733), a research preprint by authors affiliated with Nanjing University and NVIDIA (November 2026). The benchmark evaluates how coding agents recreate games through play.
 
-Silent Meridian is featured in Appendix C.1 and Figure S8: Claude Opus 5.5's recreation scored **98.65/100** for fidelity to the original, the highest in the reported experiments.
+Silent Meridian is featured in Appendix C.1 and Figure S8: Claude Opus 5.5's recreation scored **98.65/100** for fidelity to the original, the highest among the seven recreations of Silent Meridian.
 
-我的两款开源游戏入选了 GameRecreationBench 的 100 款参考游戏。其中《静默子午线》还被论文选为完整复刻过程的案例，AI 复刻版本的还原度为整个实验最高。
+我的两款开源游戏入选了 GameRecreationBench 的 100 款参考游戏。其中《静默子午线》还被论文选为完整复刻过程的案例，Claude Opus 5.5 的复刻获 **98.65/100**，在该游戏的七次复刻中得分最高。
 
 [Read the paper ↗](https://arxiv.org/html/2611.41733v1) · [Explore the dataset ↗](https://huggingface.co/datasets/lulidong/GameRecreationBench)
 
